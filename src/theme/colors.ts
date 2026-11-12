@@ -1,0 +1,15 @@
+export const palette = {
+  accent: '#0284C7',
+  amber: '#DC2626',
+  crimson: '#DC2626',
+  crimsonSoft: '#FEE2E2',
+  danger: '#DC2626',
+  muted: '#64748B',
+  navy: '#0369A1',
+  onNavy: '#E0F2FE',
+  placeholder: '#94A3B8',
+  softBlue: '#7DD3FC',
+  success: '#0284C7',
+  violet: '#0369A1',
+  white: '#FFFFFF',
+} as const;
